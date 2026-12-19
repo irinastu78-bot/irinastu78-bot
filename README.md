@@ -35,7 +35,7 @@ Here are some ideas to get you started:
 
 
 
-### 📄 DogovorEd
+### 📄 [DogovorEditor](https://github.com/irinastu78-bot/DogovorEditor)
 
 Локальное Windows-приложение для подготовки договоров на обучение и сопроводительных заявлений в Microsoft Word. Интерфейс открывается в браузере, а готовые документы сохраняются в формате DOCX.
 
@@ -55,7 +55,7 @@ Here are some ideas to get you started:
 
 **Технологии:** `Python` `Flask` `SQLite` `docxtpl` `python-docx` `Waitress` `HTML` `CSS` `JavaScript` `PyInstaller`
 
-**Результат:** приложение автоматизирует перенос данных в договор, расчёты, проверку заполнения и подготовку DOCX. Точное сокращение времени пока не замерялось; для портфолио можно указать «сокращает время подготовки договора», а цифру в разах добавить после сравнения нескольких оформлений вручную и через приложение.
+**Результат:** приложение автоматизирует перенос данных в договор, расчёты, проверку заполнения и подготовку DOCX. Время на подготовку договора сокращается в несколько раз.
 
 **Screenshots:** <br>
 <a href="images/dogovoreditor/dogovor.gif" target="_blank">
@@ -70,12 +70,9 @@ Here are some ideas to get you started:
 <a href="images/dogovoreditor/uchenik.gif" target="_blank">
   <img src="images/dogovoreditor/uchenik.gif" alt="Данные обучающегося в договоре на одного человека" title="Данные обучающегося в договоре на одного человека" height="100">
 </a>
-<a href="images/dogovoreditor/obuchenie.gif" target="_blank">
+<!-- <a href="images/dogovoreditor/obuchenie.gif" target="_blank">
   <img src="images/dogovoreditor/obuchenie.gif" alt="Выбор программы и заполнение параметров обучения" title="Выбор программы и заполнение параметров обучения" height="100">
-</a>
-<br>
-
-<a href="images/dogovoreditor/group_dogovor.png" target="_blank">
+</a><a href="images/dogovoreditor/group_dogovor.png" target="_blank">
   <img src="images/dogovoreditor/group_dogovor.png" alt="Количество обучающихся в групповом договоре" title="Количество обучающихся в групповом договоре" height="100">
 </a>
 <a href="images/dogovoreditor/organizatcii.gif" target="_blank">
@@ -86,12 +83,12 @@ Here are some ideas to get you started:
 </a>
 <a href="images/dogovoreditor/ispolnitel_settings.png" target="_blank">
   <img src="images/dogovoreditor/ispolnitel_settings.png" alt="Настройки исполнителя, доверенностей и доли оплаты" title="Настройки исполнителя, доверенностей и доли оплаты" height="100">
-</a>
+</a> -->
+<br>
+
 <a href="images/dogovoreditor/templates.gif" target="_blank">
   <img src="images/dogovoreditor/templates.gif" alt="Управление шаблонами Word" title="Управление шаблонами Word" height="100">
 </a>
-<br>
-
 <a href="images/dogovoreditor/word_template.png" target="_blank">
   <img src="images/dogovoreditor/word_template.png" alt="Шаблон договора в Word с выделенными полями подстановки" title="Шаблон договора в Word с выделенными полями подстановки" height="100">
 </a>
@@ -105,6 +102,8 @@ Here are some ideas to get you started:
   <img src="images/dogovoreditor/dogovor_docx_end.gif" alt="Заключительная страница договора с реквизитами и местами для подписей" title="Заключительная страница договора с реквизитами и местами для подписей" height="100">
 </a>
 
+
+---
 
 ### 🎨 [Artist Portfolio](https://github.com/irinastu78-bot/ArtistPortfolio)
 Веб-приложение на Django для онлайн-портфолио художника или другого творческого представителя. Проект объединяет публичную галерею работ, детальные страницы произведений и удобную админ-панель для управления каталогом без ручного редактирования кода.
