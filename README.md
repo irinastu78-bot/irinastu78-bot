@@ -34,6 +34,78 @@ Here are some ideas to get you started:
 ## 🚀 Основные проекты
 
 
+
+### 📄 DogovorEd
+
+Локальное Windows-приложение для подготовки договоров на обучение и сопроводительных заявлений в Microsoft Word. Интерфейс открывается в браузере, а готовые документы сохраняются в формате DOCX.
+
+**Задача:** упростить регулярное оформление договоров — перенести реквизиты и параметры обучения в форму, проверить заполнение и сформировать документ по выбранному шаблону.
+
+**Что реализовано:**
+
+- Несколько типов договоров: для одного обучающегося и группы, а также варианты, которые заказчик заполняет самостоятельно.
+- Два вида сопроводительных заявлений, которые можно сформировать вместе с договором.
+- Автосохранение черновиков, справочники организаций и учебных программ.
+- Расчёт общей стоимости и распределения оплаты; сумма для группы рассчитывается по числу обучающихся и цене за человека.
+- Проверка обязательных полей до создания документа.
+- Автозаполнение формулировок, сумм прописью и подписей.
+- Редактируемые DOCX-шаблоны с версиями: можно использовать актуальную или выбрать прежнюю.
+- Настройка папки для готовых файлов и открытие результата в Microsoft Word.
+- Локальная работа без обязательного подключения к интернету; данные хранятся на компьютере пользователя.
+
+**Технологии:** `Python` `Flask` `SQLite` `docxtpl` `python-docx` `Waitress` `HTML` `CSS` `JavaScript` `PyInstaller`
+
+**Результат:** приложение автоматизирует перенос данных в договор, расчёты, проверку заполнения и подготовку DOCX. Точное сокращение времени пока не замерялось; для портфолио можно указать «сокращает время подготовки договора», а цифру в разах добавить после сравнения нескольких оформлений вручную и через приложение.
+
+**Screenshots:** <br>
+<a href="images/dogovoreditor/dogovor.gif" target="_blank">
+  <img src="images/dogovoreditor/dogovor.gif" alt="Основная форма редактора договора" title="Основная форма редактора договора" height="100">
+</a>
+<a href="images/dogovoreditor/vybor_tipa.png" target="_blank">
+  <img src="images/dogovoreditor/vybor_tipa.png" alt="Выбор типа договора или заявления" title="Выбор типа договора или заявления" height="100">
+</a>
+<a href="images/dogovoreditor/zakazchik.gif" target="_blank">
+  <img src="images/dogovoreditor/zakazchik.gif" alt="Реквизиты заказчика и данные его представителя" title="Реквизиты заказчика и данные его представителя" height="100">
+</a>
+<a href="images/dogovoreditor/uchenik.gif" target="_blank">
+  <img src="images/dogovoreditor/uchenik.gif" alt="Данные обучающегося в договоре на одного человека" title="Данные обучающегося в договоре на одного человека" height="100">
+</a>
+<a href="images/dogovoreditor/obuchenie.gif" target="_blank">
+  <img src="images/dogovoreditor/obuchenie.gif" alt="Выбор программы и заполнение параметров обучения" title="Выбор программы и заполнение параметров обучения" height="100">
+</a>
+<br>
+
+<a href="images/dogovoreditor/group_dogovor.png" target="_blank">
+  <img src="images/dogovoreditor/group_dogovor.png" alt="Количество обучающихся в групповом договоре" title="Количество обучающихся в групповом договоре" height="100">
+</a>
+<a href="images/dogovoreditor/organizatcii.gif" target="_blank">
+  <img src="images/dogovoreditor/organizatcii.gif" alt="Справочник организаций и форма создания карточки" title="Справочник организаций и форма создания карточки" height="100">
+</a>
+<a href="images/dogovoreditor/programs.gif" target="_blank">
+  <img src="images/dogovoreditor/programs.gif" alt="Справочник учебных программ и форма добавления программы" title="Справочник учебных программ и форма добавления программы" height="100">
+</a>
+<a href="images/dogovoreditor/ispolnitel_settings.png" target="_blank">
+  <img src="images/dogovoreditor/ispolnitel_settings.png" alt="Настройки исполнителя, доверенностей и доли оплаты" title="Настройки исполнителя, доверенностей и доли оплаты" height="100">
+</a>
+<a href="images/dogovoreditor/templates.gif" target="_blank">
+  <img src="images/dogovoreditor/templates.gif" alt="Управление шаблонами Word" title="Управление шаблонами Word" height="100">
+</a>
+<br>
+
+<a href="images/dogovoreditor/word_template.png" target="_blank">
+  <img src="images/dogovoreditor/word_template.png" alt="Шаблон договора в Word с выделенными полями подстановки" title="Шаблон договора в Word с выделенными полями подстановки" height="100">
+</a>
+<a href="images/dogovoreditor/docx_ready.png" target="_blank">
+  <img src="images/dogovoreditor/docx_ready.png" alt="Результат формирования: договор и два сопроводительных заявления" title="Результат формирования: договор и два сопроводительных заявления" height="100">
+</a>
+<a href="images/dogovoreditor/dogovor_docx.gif" target="_blank">
+  <img src="images/dogovoreditor/dogovor_docx.gif" alt="Первая страница готового договора в Word" title="Первая страница готового договора в Word" height="100">
+</a>
+<a href="images/dogovoreditor/dogovor_docx_end.gif" target="_blank">
+  <img src="images/dogovoreditor/dogovor_docx_end.gif" alt="Заключительная страница договора с реквизитами и местами для подписей" title="Заключительная страница договора с реквизитами и местами для подписей" height="100">
+</a>
+
+
 ### 🎨 [Artist Portfolio](https://github.com/irinastu78-bot/ArtistPortfolio)
 Веб-приложение на Django для онлайн-портфолио художника или другого творческого представителя. Проект объединяет публичную галерею работ, детальные страницы произведений и удобную админ-панель для управления каталогом без ручного редактирования кода.
 
